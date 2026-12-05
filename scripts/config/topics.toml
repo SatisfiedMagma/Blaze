@@ -1,0 +1,10 @@
+[topics]
+fe = "Functional Equations"
+real-poly = "Real Polynomials"
+int-poly = "Integer Polynomials"
+primes = "Prime Numbers"
+groups = "Group Theory"
+lin-alg = "Linear Algebra"
+analysis = "Real Analysis"
+misc = "Miscellaneous"
+sub-n-die = "Spamming Substitutions"

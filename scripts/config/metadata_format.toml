@@ -1,0 +1,26 @@
+source = "INMO 2021/6"  # for example, IMO 2002/3. write NULL if unknown.
+url = "www.example.com" # trimmed or untrimmed AoPS URLs, any URL is fine
+
+description = ""		# some nice keywords, to easily search the problem
+
+topics = ["fe", "misc", "sub-n-die"]		# Put analysis for ISI/CMI entrances.
+# few suggestions for topics
+# pop, real-poly, int-poly, primes, groups, lin-alg, analysis
+
+olympiad_subject = "A" # Allowed values: "N", "C", "G", "A".
+# write NULL if its a not a olympiad problem.
+
+type = "proof" # Allowed values: "proof", "single", "multiple"
+
+has_solution = true # Put false if you don't intend to add solution at that time
+
+difficulty = 3 # Scale 1–5
+# 1 - trivial
+# 2 - easy
+# 3 - moderate
+# 4 - hard
+# 5 - brutal
+
+# DON'T TOUCH
+created_at = "2026-12-05T08:00:00+05:30"
+updated_at = "2026-12-05T08:00:00+05:30"
