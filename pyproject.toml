@@ -1,2 +1,2 @@
 [tool.black]
-line-length = 61
+line-length = 81

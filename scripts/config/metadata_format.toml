@@ -3,7 +3,7 @@ url = "www.example.com" # trimmed or untrimmed AoPS URLs, any URL is fine
 
 description = ""		# some nice keywords, to easily search the problem
 
-topics = ["fe", "misc", "sub-n-die"]		# Put analysis for ISI/CMI entrances.
+topics = ["fe", "misc", "sub-n-die"]		# Put analysis for ISI/CMI entrance or calculus problems
 # few suggestions for topics
 # pop, real-poly, int-poly, primes, groups, lin-alg, analysis
 
@@ -22,5 +22,5 @@ difficulty = 3 # Scale 1–5
 # 5 - brutal
 
 # DON'T TOUCH
-created_at = "2026-12-05T08:00:00+05:30"
-updated_at = "2026-12-05T08:00:00+05:30"
+created_at = ""
+updated_at = ""
