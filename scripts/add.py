@@ -61,14 +61,24 @@ def adder(source: str):
     prob_data = metadata(source)
     prob_puid = puid(source, prob_data["type"])
 
-    prob_path = f"{DATABASE_PATH}/{prob_type_paths[prob_data["type"]]}/{prob_puid}"
+    prob_path = (
+        f"{DATABASE_PATH}/{prob_type_paths[prob_data["type"]]}/{prob_puid}"
+    )
     os.makedirs(prob_path)
-    
+
     with open(f"{prob_path}/{prob_puid}.toml", "w") as f:
         f.write(tomlkit.dumps(prob_data))
 
-    os.system(f"touch {prob_path}/problem.tex")
-    os.system(f"touch {prob_path}/solution.tex")
+    input_template = "% Problem Statement Here.\n\n---\n% Solution Here.\n\n---\n% Personal Comments Here. (If any)\n"
+
+    tex_path = f"{prob_path}/{prob_puid}.tex"
+
+    with open(tex_path, "w") as f:
+        f.write(input_template)
+
+    subprocess.run(f"{EDITOR} {tex_path}", shell=True)
+
+    print("Problem successfully added ✅")
 
 
-# adder("IMO 2022/5")
+adder("Engel")

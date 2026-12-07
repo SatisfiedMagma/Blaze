@@ -163,3 +163,21 @@ def puid(prob_source: str, prob_type: str):
         final_puid = puid_adjoiner(contest, year, problem_no, counter)
 
     return final_puid
+
+# this one is by AI
+def find_problem(puid: str) -> str:
+    locations = [
+        os.path.join(DATABASE_PATH, "proofs", puid),
+        os.path.join(DATABASE_PATH, "mcqs", "single_correct", puid),
+        os.path.join(DATABASE_PATH, "mcqs", "multiple_correct", puid),
+    ]
+
+    matches = [path for path in locations if os.path.isdir(path)]
+
+    if not matches:
+        raise FileNotFoundError(f"Problem {puid} not found")
+
+    if len(matches) > 1:
+        raise ValueError(f"Duplicate PUID: {puid}")
+
+    return matches[0]
