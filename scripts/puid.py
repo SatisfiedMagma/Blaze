@@ -26,6 +26,7 @@ contests_proof = {
     "ISI BMath": "BMUGB",
     "ISI BStat": "BSUGB",
     "USAJMO": "JMO",
+    "ISL": "SL",
     "Shortlist": "SL",
     "IMO Shortlist": "SL",
     "Regional Math Olympiad": "RMO",
@@ -163,6 +164,8 @@ def puid(prob_source: str, prob_type: str):
         final_puid = puid_adjoiner(contest, year, problem_no, counter)
 
     return final_puid
+
+print(puid("CMI 2013/B4", "single"))
 
 # this one is by AI
 def find_problem(puid: str) -> str:
